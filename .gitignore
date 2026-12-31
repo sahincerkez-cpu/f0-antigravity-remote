@@ -1,0 +1,9 @@
+# Build artifacts
+.ufbt/
+.cache/
+*.o
+*.elf
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
